@@ -1,0 +1,139 @@
+* {
+     box-sizing: border-box;
+     font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+     background: #f2f5f9;
+     margin: 0;
+     padding: 30px;
+}
+
+.cv {
+     max-width: 1100px;
+     margin: auto;
+     background: #ffffff;
+     border-radius: 10px;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+     overflow: hidden;
+}
+
+/* HEADER */
+.cv-header {
+     display: flex;
+     justify-content: space-between;
+     padding: 30px 40px;
+     background: linear-gradient(135deg, #007acc, #005f99);
+     color: white;
+}
+
+.header-left h1 {
+     margin: 0;
+     font-size: 34px;
+     letter-spacing: 2px;
+}
+
+.header-left h2 {
+     margin: 6px 0 15px;
+     font-weight: normal;
+}
+
+.info {
+     list-style: none;
+     padding: 0;
+     margin: 0;
+}
+
+.info li {
+     font-size: 14px;
+     margin-bottom: 5px;
+}
+
+.header-right img {
+     width: 130px;
+     height: 170px;
+     object-fit: cover;
+     border-radius: 8px;
+     border: 3px solid #ffffff;
+}
+
+/* CONTENT */
+.content {
+     display: grid;
+     grid-template-columns: 2fr 1fr;
+     gap: 30px;
+     padding: 40px;
+}
+
+section {
+     margin-bottom: 30px;
+}
+
+section h3 {
+     color: #007acc;
+     border-left: 4px solid #007acc;
+     padding-left: 10px;
+     margin-bottom: 15px;
+     font-size: 18px;
+}
+
+/* JOB */
+.job h4 {
+     margin: 0;
+}
+
+.job span {
+     font-size: 13px;
+     color: #666;
+}
+
+.job ul {
+     padding-left: 20px;
+}
+
+.link a {
+     color: #007acc;
+     text-decoration: none;
+     font-weight: bold;
+}
+
+/* SKILLS */
+.skills {
+     display: flex;
+     flex-wrap: wrap;
+     gap: 10px;
+}
+
+.skills span {
+     background: #e8f2ff;
+     color: #007acc;
+     padding: 6px 14px;
+     border-radius: 20px;
+     font-size: 13px;
+}
+
+/* STRENGTHS */
+.strengths {
+     padding-left: 18px;
+}
+
+/* FOOTER */
+.cv-footer {
+     background: #f7f9fc;
+     padding: 20px 40px;
+     font-size: 14px;
+     color: #444;
+     border-top: 1px solid #eaeaea;
+}
+
+/* PRINT (PDF) */
+@media print {
+     body {
+          background: white;
+          padding: 0;
+     }
+
+     .cv {
+          box-shadow: none;
+     }
+}
